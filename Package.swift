@@ -15,8 +15,8 @@ let package = Package(
         )
     ],
     dependencies: [
-        .package(url: "git@github.com:AlexanderKadyrov/Network.git", exact: "1.0.6"),
-        .package(url: "git@github.com:AlexanderKadyrov/UI.git", exact: "1.0.3")
+        .package(url: "https://github.com/AlexanderKadyrov/Network.git", exact: "1.0.7"),
+        .package(url: "https://github.com/AlexanderKadyrov/UI.git", exact: "1.0.3")
     ],
     targets: [
         .target(
